@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\bin\Debug\net10.0\HelloAsmi.exe
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\bin\Debug\net10.0\HelloAsmi.deps.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\bin\Debug\net10.0\HelloAsmi.runtimeconfig.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\bin\Debug\net10.0\HelloAsmi.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\bin\Debug\net10.0\HelloAsmi.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\HelloAsmi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\HelloAsmi.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\HelloAsmi.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\HelloAsmi.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\HelloAsmi.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\refint\HelloAsmi.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\HelloAsmi.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\HelloAsmi.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloAsmi\obj\Debug\net10.0\ref\HelloAsmi.dll

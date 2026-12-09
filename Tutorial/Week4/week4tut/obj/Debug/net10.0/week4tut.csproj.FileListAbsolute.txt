@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\bin\Debug\net10.0\week4tut.exe
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\bin\Debug\net10.0\week4tut.deps.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\bin\Debug\net10.0\week4tut.runtimeconfig.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\bin\Debug\net10.0\week4tut.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\bin\Debug\net10.0\week4tut.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\week4tut.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\week4tut.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\week4tut.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\week4tut.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\week4tut.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\refint\week4tut.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\week4tut.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\week4tut.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week4\week4tut\obj\Debug\net10.0\ref\week4tut.dll

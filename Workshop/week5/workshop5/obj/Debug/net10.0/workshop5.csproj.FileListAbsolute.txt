@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\workshop5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\workshop5.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\workshop5.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\workshop5.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\bin\Debug\net10.0\workshop5.exe
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\bin\Debug\net10.0\workshop5.deps.json
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\bin\Debug\net10.0\workshop5.runtimeconfig.json
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\bin\Debug\net10.0\workshop5.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\bin\Debug\net10.0\workshop5.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\workshop5.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\refint\workshop5.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\workshop5.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\workshop5.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week5\workshop5\obj\Debug\net10.0\ref\workshop5.dll

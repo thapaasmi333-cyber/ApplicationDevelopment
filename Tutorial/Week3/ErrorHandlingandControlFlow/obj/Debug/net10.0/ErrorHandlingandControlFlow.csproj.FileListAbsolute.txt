@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ErrorHandlingandControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ErrorHandlingandControlFlow.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ErrorHandlingandControlFlow.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ErrorHandlingandControlFlow.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\bin\Debug\net10.0\ErrorHandlingandControlFlow.exe
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\bin\Debug\net10.0\ErrorHandlingandControlFlow.deps.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\bin\Debug\net10.0\ErrorHandlingandControlFlow.runtimeconfig.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\bin\Debug\net10.0\ErrorHandlingandControlFlow.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\bin\Debug\net10.0\ErrorHandlingandControlFlow.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ErrorHandlingandControlFlow.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\refint\ErrorHandlingandControlFlow.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ErrorHandlingandControlFlow.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ErrorHandlingandControlFlow.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week3\ErrorHandlingandControlFlow\obj\Debug\net10.0\ref\ErrorHandlingandControlFlow.dll

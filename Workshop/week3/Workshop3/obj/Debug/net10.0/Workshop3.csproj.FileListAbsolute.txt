@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\bin\Debug\net10.0\Workshop3.exe
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\bin\Debug\net10.0\Workshop3.deps.json
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\bin\Debug\net10.0\Workshop3.runtimeconfig.json
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\bin\Debug\net10.0\Workshop3.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\bin\Debug\net10.0\Workshop3.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\Workshop3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\Workshop3.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\Workshop3.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\Workshop3.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\Workshop3.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\refint\Workshop3.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\Workshop3.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\Workshop3.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Workshop\week3\Workshop3\obj\Debug\net10.0\ref\Workshop3.dll

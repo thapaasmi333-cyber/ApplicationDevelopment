@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\bin\Debug\net10.0\HelloDipang.exe
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\bin\Debug\net10.0\HelloDipang.deps.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\bin\Debug\net10.0\HelloDipang.runtimeconfig.json
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\bin\Debug\net10.0\HelloDipang.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\bin\Debug\net10.0\HelloDipang.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\HelloDipang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\HelloDipang.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\HelloDipang.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\HelloDipang.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\HelloDipang.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\refint\HelloDipang.dll
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\HelloDipang.pdb
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\HelloDipang.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\文件\Application Development\Tutorial\Week1\HelloDipang\obj\Debug\net10.0\ref\HelloDipang.dll
